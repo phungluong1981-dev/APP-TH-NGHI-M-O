@@ -1,0 +1,6 @@
+{
+  "name": "Vật lý 8 Tương tác",
+  "description": "Hệ thống mô phỏng hiện tượng Vật lí lớp 8 tương tác trực quan 2D và Trợ giảng AI cho học sinh THCS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
